@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Detail District — Staten Island</title>
+  <meta name="description" content="Detail District — Premium auto detailing in Staten Island. Exterior wash, interior detail, full detail. DM @detail.district0 on Instagram or TikTok to book." />
+  <link rel="icon" href="data:,">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0d0f;
+      --panel:#0f1113;
+      --muted:#9aa0a6;
+      --accent:#00d1ff;
+      --glass: rgba(255,255,255,0.03);
+      --radius:12px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+      background:linear-gradient(180deg,#050505 0%, #0b0d0f 60%);
+      color:#e9eef2;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      -webkit-tap-highlight-color:transparent;
+    }
+
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+
+    /* Header */
+    header.site-header{position:sticky;top:0;z-index:40;background:linear-gradient(180deg, rgba(11,13,15,0.9), rgba(11,13,15,0.7));backdrop-filter: blur(6px);border-bottom:1px solid rgba(255,255,255,0.03)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0;}
+    .brand{display:flex;flex-direction:column;line-height:1}
+    .brand .logo{font-weight:800;letter-spacing:0.6px;font-size:20px}
+    .brand .sub{font-size:12px;color:var(--muted);margin-top:2px}
+
+    nav.nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600;font-size:14px}
+    nav.nav a:hover{color:var(--accent);}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:40px;align-items:center;padding:70px 0;}
+    .hero-left h1{font-size:44px;margin:0 0 14px 0;line-height:1.02}
+    .hero-left p.lead{color:var(--muted);margin:0 0 22px 0;font-size:16px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;font-weight:700;border:1px solid rgba(255,255,255,0.04);
+      text-decoration:none;color:inherit;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      transition:transform .14s ease, box-shadow .14s ease;
+    }
+    .btn:active{transform:translateY(1px)}
+    .btn-primary{background:linear-gradient(180deg, rgba(0,209,255,0.12), rgba(0,209,255,0.06));border:1px solid rgba(0,209,255,0.16);color:#cffcff}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:14px;padding:14px;border:1px solid rgba(255,255,255,0.03);
+      box-shadow: 0 6px 22px rgba(2,6,10,0.7);
+    }
+    .hero-image{width:100%;height:320px;border-radius:10px;background-size:cover;background-position:center;border:1px solid rgba(255,255,255,0.03)}
+    .meta{display:flex;gap:12px;align-items:center;margin-top:12px;color:var(--muted);font-size:14px}
+
+    /* Services */
+    section.services{padding:40px 0}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{
+      background:var(--panel);border-radius:12px;padding:18px;border:1px solid rgba(255,255,255,0.03);
+      display:flex;flex-direction:column;gap:10px;min-height:135px;
+    }
+    .service h4{margin:0;font-size:16px}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Gallery */
+    section.gallery{padding:40px 0}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .gallery-item{height:150px;border-radius:10px;background-size:cover;background-position:center;border:1px solid rgba(255,255,255,0.04)}
+
+    /* About / Footer */
+    .about{display:flex;gap:24px;align-items:flex-start;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .about p{color:var(--muted);margin:0;font-size:15px}
+    footer{padding:30px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;align-items:center}
+    footer .socials a{margin-left:12px;color:var(--muted);text-decoration:none;font-weight:700}
+    footer .socials a:hover{color:var(--accent)}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;gap:20px;padding:40px 0}
+      .hero-image{height:260px}
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .gallery-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      .header-inner{padding:12px 0}
+      .brand .logo{font-size:18px}
+      .services-grid{grid-template-columns:1fr}
+      .gallery-grid{grid-template-columns:1fr}
+      nav.nav{display:none}
+    }
+
+    /* subtle hover */
+    .service:hover{transform:translateY(-6px);transition:transform .18s ease}
+    .gallery-item:hover{transform:scale(1.02);transition:transform .18s ease}
+  </style>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand" aria-label="Detail District brand">
+        <div class="logo">Detail District</div>
+        <div class="sub">Staten Island</div>
+      </div>
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-left">
+        <h1 id="hero-heading">Premium Auto Detailing in Staten Island</h1>
+        <p class="lead">Showroom-level results for your daily driver. Exterior, interior, and full details with optional mobile service — DM us to book.</p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://www.instagram.com/detail.district0/" target="_blank" rel="noopener noreferrer" aria-label="Message on Instagram">
+            📸 Message on Instagram
+          </a>
+          <a class="btn btn-ghost" href="https://www.tiktok.com/@detail.district0" target="_blank" rel="noopener noreferrer" aria-label="Message on TikTok">
+            🎵 Message on TikTok
+          </a>
+          <a class="btn btn-ghost" href="#gallery" aria-label="View gallery">View gallery</a>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:14px;">
+          <strong>Services:</strong> Exterior Wash · Interior Detail · Full Detail
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-hidden="false">
+        <div class="hero-image" role="img" aria-label="Shiny car after detailing"
+          style="background-image:url('https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7d2c6b0563286cc7ae0754efb7f5bda9');"></div>
+
+        <div class="meta">
+          <div style="display:flex;flex-direction:column">
+            <div style="font-weight:700">Mobile & Shop Service</div>
+            <div style="color:var(--muted);font-size:13px">We come to you or you can drop by</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services" aria-labelledby="services-heading">
+      <h2 id="services-heading" style="margin:0 0 16px 0;font-size:20px">Services</h2>
+      <div class="services-grid" role="list">
+        <div class="service" role="listitem">
+          <h4>Exterior Wash</h4>
+          <p>Hand wash, wheel clean, tire dressing, and paint-friendly drying. Great as a standalone refresh.</p>
+        </div>
+        <div class="service" role="listitem">
+          <h4>Interior Detail</h4>
+          <p>Vacuum, steam clean, leather care, dashboard & trim treatment, odor reduction.</p>
+        </div>
+        <div class="service" role="listitem">
+          <h4>Full Detail</h4>
+          <p>Combined interior + exterior deep detail for vehicles that need extra attention.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading" style="margin:0 0 16px 0;font-size:20px">Gallery (sample photos)</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1511396271969-5f0b4d1916d7?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=8d6c3f0c9a5e1c1bf0f9e5a0f2a4ed8a');" role="img" aria-label="Before and after detail photo 1"></div>
+        <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1558980664-10a0b39d241b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3ffa9f5b6f8a59b4e9b1a6efb8f5d6a4');" role="img" aria-label="Before and after detail photo 2"></div>
+        <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=22a7e9b9d0a9c1f3c0fc2d2f1d6a4f9a');" role="img" aria-label="Before and after detail photo 3"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" style="padding:26px 0">
+      <div class="about">
+        <div style="flex:1">
+          <h3 style="margin:0 0 8px 0">About Detail District</h3>
+          <p>Detail District brings premium, reliable auto detailing to Staten Island. We focus on paint-safe methods, high-quality products (ceramic coatings available by request), and exceptional customer care. DM us on Instagram or TikTok to request a quote or schedule a mobile visit.</p>
+        </div>
+        <div style="width:260px">
+          <h4 style="margin:0 0 8px 0">Quick info</h4>
+          <p style="margin:0;color:var(--muted)">Service area: Staten Island<br/>Services: Exterior · Interior · Full Detail<br/>Booking: DM on Instagram or TikTok</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" style="padding:26px 0">
+      <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+        <div style="flex:1;min-width:220px">
+          <h3 style="margin:0 0 6px 0">Ready to shine?</h3>
+          <p style="margin:0;color:var(--muted)">DM us with your vehicle make/model, desired service, and preferred date/time.</p>
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://www.instagram.com/detail.district0/" target="_blank" rel="noopener noreferrer">Message on Instagram</a>
+          <a class="btn btn-primary" href="https://www.tiktok.com/@detail.district0" target="_blank" rel="noopener noreferrer">Message on TikTok</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container" role="contentinfo" aria-label="Footer">
+    <div>© <strong>Detail District</strong> — Staten Island</div>
+    <div class="socials">
+      <span style="color:var(--muted)">Follow:</span>
+      <a href="https://www.instagram.com/detail.district0/" target="_blank" rel="noopener noreferrer">@detail.district0</a>
+      <a href="https://www.tiktok.com/@detail.district0" target="_blank" rel="noopener noreferrer">@detail.district0</a>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const href = a.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          const el = document.querySelector(href);
+          if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      })
+    });
+
+    // Small accessibility improvement: focus heading on hash navigation
+    window.addEventListener('hashchange', ()=>{
+      const id = location.hash.slice(1);
+      const el = document.getElementById(id);
+      if(el) el.setAttribute('tabindex','-1'), el.focus();
+    });
+  </script>
+</body>
+</html>
